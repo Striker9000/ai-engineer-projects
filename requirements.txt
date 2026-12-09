@@ -1,0 +1,7 @@
+# common/llm.py uses only the standard library for Ollama. The rest is optional per project.
+anthropic          # only if you use the Claude backend (ANTHROPIC_API_KEY in your environment)
+fastapi            # 01b website
+uvicorn            # 01b website
+pypdf              # 03 invoices, only for PDF input
+pytest
+httpx              # pytest + FastAPI TestClient

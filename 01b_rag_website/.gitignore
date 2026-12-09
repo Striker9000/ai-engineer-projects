@@ -1,0 +1,8 @@
+users.json
+demo_passwords.txt
+.secret_key
+audit.jsonl
+index.json
+permissions.json
+server.log
+__pycache__/

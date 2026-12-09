@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+# generated while running
+index.json
+bookings.json
+extracted/
+approved.csv
+review_queue.csv
+results.csv
+history.csv
+*.log
+# never commit these (01b creates them locally)
+.secret_key
+users.json
+demo_passwords.txt
+audit.jsonl
+permissions.json

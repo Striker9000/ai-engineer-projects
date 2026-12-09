@@ -1,0 +1,4 @@
+{
+  "_comment": "Which roles may read each document. Any doc not listed is readable by every logged-in user. Copy to permissions.json to customize.",
+  "staff_only_closing_checklist.md": ["manager", "admin"]
+}
