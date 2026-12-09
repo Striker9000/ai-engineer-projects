@@ -1,0 +1,12 @@
+Bright Lights Staging LLC (demo vendor)
+Invoice No: BL-1188
+Invoice date: Dec 1, 2026
+Customer: Starlight Lounge
+
+Moving head light rental  - 5 units @ $200.00 = $1,000.00
+Lighting tech (flat)      - 1 @ $250.00      =   $250.00
+
+Subtotal  $1,250.00
+Tax       $104.69
+Total     $1,364.69
+Please pay within 30 days.

@@ -1,0 +1,10 @@
+CLEAN TEAM JANITORIAL (demo vendor)
+Invoice: CT-5530     Date: 2026-12-02
+Client: Starlight Lounge
+
+Post-event deep clean      3   x  45.00   = 135.00
+Patio pressure wash        2   x  30.00   =  60.00
+
+SUBTOTAL ............................ 205.00
+TAX (8.375%) ........................  17.17
+TOTAL ............................... 222.17

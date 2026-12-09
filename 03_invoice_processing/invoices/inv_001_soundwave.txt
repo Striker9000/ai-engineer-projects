@@ -1,0 +1,13 @@
+SOUNDWAVE AUDIO RENTALS (demo vendor)
+4410 Industrial Rd, Las Vegas NV
+INVOICE #SW-2291            Date: 2026-11-28
+Bill to: Starlight Lounge
+
+Description                    Qty   Unit Price    Amount
+QSC K12.2 speaker rental        2      150.00      300.00
+Subwoofer rental                1       80.00       80.00
+
+                                   Subtotal:      380.00
+                                   Sales tax:      31.83
+                                   TOTAL DUE:     411.83
+Terms: Net 15
